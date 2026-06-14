@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+runtime/
+
+# OS
+.DS_Store
+
+# Large / regenerable artifacts (not part of this reviewer snapshot)
+RCT_02/
+out/
+out_nofilter/
+final_figures/
+logs/
+*.zip
+*.mat

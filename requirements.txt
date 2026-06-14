@@ -1,0 +1,40 @@
+# rct-fsflow environment
+# Python 3.11.9 (module load python/3.11.9 on Midway3)
+#
+# Recreate with:
+#   module load python/3.11.9
+#   python3 -m venv runtime/venv
+#   source runtime/venv/bin/activate
+#   pip install -r requirements.txt
+
+# --- Core scientific stack (directly used by paperflow/ and cli/) ---
+numpy==2.2.6
+scipy==1.16.1
+pandas==2.3.2
+h5py==3.14.0
+scikit-learn==1.7.1
+matplotlib==3.10.5
+
+# --- Installed but not directly imported (kept for full reproducibility) ---
+contourpy==1.3.3
+cramjam==2.11.0
+cycler==0.12.1
+fastparquet==2024.11.0
+fonttools==4.59.1
+fsspec==2025.7.0
+joblib==1.5.1
+kiwisolver==1.4.9
+llvmlite==0.44.0
+numba==0.61.2
+packaging==25.0
+patsy==1.0.1
+pillow==11.3.0
+pyarrow==21.0.0
+pyparsing==3.2.3
+python-dateutil==2.9.0.post0
+pytz==2025.2
+six==1.17.0
+statsmodels==0.14.5
+threadpoolctl==3.6.0
+tqdm==4.67.1
+tzdata==2025.2
